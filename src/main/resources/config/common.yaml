@@ -1,0 +1,3 @@
+encrypt:
+  key: "ABEiM0RVZneImaq7zN3u/w=="
+  algo: "AES_128_CBC"
